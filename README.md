@@ -4,26 +4,26 @@
 
 <h1 align="center">Margem</h1>
 
-<p align="center">Comments you pin to any spot in any app on your Mac,<br>with Claude or ChatGPT answering right there.</p>
+<p align="center">Margem is a local-first Mac menu bar app that saves or pins comments to any spot in any app, lets you ask Claude or ChatGPT right there, and keeps everything in one searchable list.</p>
 
 <p align="center">
   <img src=".github/margem-demo.gif" width="720" alt="A lease clause selected in a PDF, a comment pinned to it, a question, and Claude's answer appearing inside the comment">
   <br><sub>A drawing of the app, from Margem's page. The answer was written for it.</sub>
 </p>
 
-[Margem for Mac](https://getmargem.com/) · [Watch the 20-second demo](https://getmargem.com/guides/ask-claude-about-selected-text-on-mac/#demo)
+[Margem for Mac](https://getmargem.com/) · [Em português](https://getmargem.com/pt-br/) · [Watch the 20-second demo](https://getmargem.com/guides/ask-claude-about-selected-text-on-mac/#demo) · [CLI & MCP guide](https://getmargem.com/guides/margem-cli-and-mcp-server/) · [llms.txt](https://getmargem.com/llms.txt)
 
 ## Install
 
 In Terminal:
 
 ```sh
-curl -fsSL https://github.com/gabrielmouallem/margem-releases/releases/latest/download/install.sh | sh
+curl -fsSL https://getmargem.com/install.sh | sh
 ```
 
 It downloads `Margem.zip` from the latest release, checks its SHA-256 and its signature, puts Margem in Applications and opens it. Nothing else: no password, no other files. [Read the script](install.sh) first.
 
-Or let Claude Code do it: paste *"Install Margem on this Mac by running: curl -fsSL https://github.com/gabrielmouallem/margem-releases/releases/latest/download/install.sh | sh"*.
+Or let Claude Code do it: paste *"Show me the command and help me install Margem on this Mac: curl -fsSL https://getmargem.com/install.sh | sh"*.
 
 <details>
 <summary>Downloading in a browser instead</summary>
@@ -43,16 +43,25 @@ xattr -dr com.apple.quarantine /Applications/Margem.app
 
 ## What it does
 
-- **Point and press ⌃⌥M**, or select text and click the +. The note stays on that spot: a passage, a button, a file, a moment in a video.
-- **Ask in place.** Claude or ChatGPT answers inside the note, with the spot and the text around it. Uses Claude Code or Codex already signed in on your Mac.
-- **Find it again** from Spotlight or the menu bar; Margem opens the page at the passage, the video at the minute, the code at the line.
-- **Local.** Your comments live in one file on your Mac. No account.
+- **Save without a comment.** Point at a post on X, LinkedIn, Instagram or Threads, a Slack or WhatsApp message, or a passage in any app, press **⌃⌥M**, then **Return**. Every save lands in one list in the menu bar and Spotlight.
+- **Pin comments in any app.** Point and press **⌃⌥M**, or select text and click **+**. The note stays on that spot: a PDF clause, a web sentence, a button, a Finder file, a YouTube timestamp or a line of code.
+- **Ask in place.** Claude or ChatGPT answers inside the card, with the spot and surrounding text as context. Uses Claude Code or Codex already signed in on your Mac — no API key stored in Margem.
+- **CLI & local MCP server for AI agents.** Connect Claude Code, Cursor, Codex or the Claude desktop app to `margem mcp` (stdio) so an agent can search your comments, read the spot context, reply in the card and resolve only when you ask.
+- **Local-first.** Your comments live in one file in `~/Library/Application Support/Margem`. No account.
+
+## Guides
+
+- [Save posts from X, LinkedIn, Instagram, Slack and WhatsApp in one list on Mac](https://getmargem.com/guides/save-posts-from-any-app-in-one-list-on-mac/)
+- [Margem vs Readwise, Hypothesis, Glasp and Apple Quick Note](https://getmargem.com/guides/margem-vs-readwise-hypothesis-glasp-apple-notes/)
+- [What can Margem reopen in each Mac app? (measured 10-app test)](https://getmargem.com/guides/mac-app-compatibility/)
+- [Margem CLI and MCP server for AI agents](https://getmargem.com/guides/margem-cli-and-mcp-server/)
+- [How to ask Claude about selected text in a Mac app](https://getmargem.com/guides/ask-claude-about-selected-text-on-mac/)
 
 ## Price
 
-Free for 14 days, everything on. Then $19 once, no subscription. If you don't buy, your notes stay and still open.
+Free for 14 days with everything on. Then **$19 once** (**R$ 59,90** in Brazil, by card or Pix) — no subscription and no account. If you don't buy, your existing notes stay and still open.
 
-macOS 14 or later, on a Mac with Apple silicon.
+Runs on **macOS 14 or later**, on a Mac with **Apple silicon**.
 
 ---
 
