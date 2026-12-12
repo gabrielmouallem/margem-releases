@@ -11,7 +11,7 @@
   <br><sub>A drawing of the app, from Margem's page. The answer was written for it.</sub>
 </p>
 
-[Margem for Mac](https://getmargem.com/) · [Em português](https://getmargem.com/pt-br/) · [Watch the 20-second demo](https://getmargem.com/guides/ask-claude-about-selected-text-on-mac/#demo) · [CLI & MCP guide](https://getmargem.com/guides/margem-cli-and-mcp-server/) · [llms.txt](https://getmargem.com/llms.txt)
+[Margem for Mac](https://getmargem.com/) · [Em português](https://getmargem.com/pt-br/) · [Watch the 20-second demo](https://getmargem.com/guides/ask-claude-about-selected-text-on-mac/#demo) · [CLI & MCP guide](https://getmargem.com/guides/margem-cli-and-mcp-server/) · [Pricing](https://getmargem.com/pricing.md) · [llms.txt](https://getmargem.com/llms.txt)
 
 ## Install
 
@@ -46,13 +46,13 @@ xattr -dr com.apple.quarantine /Applications/Margem.app
 - **Save without a comment.** Point at a post on X, LinkedIn, Instagram or Threads, a Slack or WhatsApp message, or a passage in any app, press **⌃⌥M**, then **Return**. Every save lands in one list in the menu bar and Spotlight.
 - **Pin comments in any app.** Point and press **⌃⌥M**, or select text and click **+**. The note stays on that spot: a PDF clause, a web sentence, a button, a Finder file, a YouTube timestamp or a line of code.
 - **Ask in place.** Claude or ChatGPT answers inside the card, with the spot and surrounding text as context. Uses Claude Code or Codex already signed in on your Mac — no API key stored in Margem.
-- **CLI & local MCP server for AI agents.** Connect Claude Code, Cursor, Codex or the Claude desktop app to `margem mcp` (stdio) so an agent can search your comments, read the spot context, reply in the card and resolve only when you ask.
+- **CLI & local MCP server for AI agents.** Connect Claude Code, Cursor, Codex or the Claude desktop app to `margem mcp` (local stdio, 5 lightweight tools, zero Node runtime) so an agent can search your comments, read the spot context, reply in the card and resolve only when you ask.
 - **Local-first.** Your comments live in one file in `~/Library/Application Support/Margem`. No account.
 
 ## Guides
 
 - [Save posts from X, LinkedIn, Instagram, Slack and WhatsApp in one list on Mac](https://getmargem.com/guides/save-posts-from-any-app-in-one-list-on-mac/)
-- [Margem vs Readwise, Hypothesis, Glasp and Apple Quick Note](https://getmargem.com/guides/margem-vs-readwise-hypothesis-glasp-apple-notes/)
+- [Margem vs Readwise, Raindrop.io, Anybox, GoodLinks, Hypothesis, Glasp & Apple Quick Note](https://getmargem.com/guides/margem-vs-readwise-hypothesis-glasp-apple-notes/)
 - [What can Margem reopen in each Mac app? (measured 10-app test)](https://getmargem.com/guides/mac-app-compatibility/)
 - [Margem CLI and MCP server for AI agents](https://getmargem.com/guides/margem-cli-and-mcp-server/)
 - [How to ask Claude about selected text in a Mac app](https://getmargem.com/guides/ask-claude-about-selected-text-on-mac/)
