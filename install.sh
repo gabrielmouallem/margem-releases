@@ -8,9 +8,9 @@
 # Options (environment):  MARGEM_ZIP=<url or path>  MARGEM_DEST=<folder>  MARGEM_NO_OPEN=1 (the tests)
 set -eu
 
-ZIP_URL="${MARGEM_ZIP:-https://github.com/gabrielmouallem/margem-releases/releases/download/v0.55/Margem.zip}"
-SHA256="21431063e6fa13752bdf66dd56206113a4eb86fb728a4de85c1834ee580750dc"
-VERSION="0.55"
+ZIP_URL="${MARGEM_ZIP:-https://github.com/gabrielmouallem/margem-releases/releases/download/v0.56/Margem.zip}"
+SHA256="c43fcac2825068f37576d3e14af0047c93a9dba1a2f933bdb26f955e1082cc06"
+VERSION="0.56"
 
 say() { printf '%s\n' "$*"; }
 fail() {
